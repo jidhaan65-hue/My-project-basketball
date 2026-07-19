@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basketball Hub | Teams</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#1e90ff;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+    transition:.3s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:140px;
+    height:140px;
+    object-fit:contain;
+    margin:20px auto;
+    display:block;
+}
+
+.card h3{
+    color:#1e90ff;
+    margin-bottom:10px;
+}
+
+.card p{
+    padding:0 20px 20px;
+    line-height:1.6;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    .hero h2{
+        font-size:28px;
+    }
+
+    .card{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🏀 Basketball Hub</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="About.html">About</a>
+<a href="Teams.html">Teams</a>
+<a href="Contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Basketball Teams</h2>
+<p>Discover some of the greatest basketball teams in the NBA.</p>
+</section>
+
+<section class="container">
+
+<div class="cards">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg" alt="Lakers">
+<h3>Los Angeles Lakers</h3>
+<p>One of the most successful NBA teams with many championships and legendary players.</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg" alt="Warriors">
+<h3>Golden State Warriors</h3>
+<p>Known for fast-paced basketball and multiple championship victories.</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg" alt="Celtics">
+<h3>Boston Celtics</h3>
+<p>A historic NBA franchise with a rich tradition and numerous titles.</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/6/67/Chicago_Bulls_logo.svg" alt="Bulls">
+<h3>Chicago Bulls</h3>
+<p>Famous for the Michael Jordan era and six NBA championships.</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/f/fb/Miami_Heat_logo.svg" alt="Heat">
+<h3>Miami Heat</h3>
+<p>A strong NBA team recognized for its competitive spirit and championships.</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/4/4a/Milwaukee_Bucks_logo.svg" alt="Bucks">
+<h3>Milwaukee Bucks</h3>
+<p>Home of star players and recent NBA championship success.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Basketball Hub | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

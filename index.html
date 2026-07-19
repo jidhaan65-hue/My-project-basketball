@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basketball Hub</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#222;
+line-height:1.6;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#0d1b2a;
+color:white;
+position:sticky;
+top:0;
+box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:orange;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:18px;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:orange;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1400&q=80");
+background-size:cover;
+background-position:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:orange;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-size:18px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#ff7b00;
+transform:scale(1.05);
+}
+
+.container{
+width:90%;
+margin:auto;
+padding:70px 0;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#0d1b2a;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+color:#0d1b2a;
+}
+
+.card p{
+padding:0 15px 20px;
+}
+
+.stats{
+background:#0d1b2a;
+color:white;
+padding:60px 20px;
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+text-align:center;
+}
+
+.stat h2{
+font-size:45px;
+color:orange;
+}
+
+.stat p{
+margin-top:10px;
+}
+
+footer{
+background:#08131f;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🏀 Basketball Hub</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="About.html">About</a></li>
+<li><a href="Teams.html">Teams</a></li>
+<li><a href="Contact.html">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Welcome to Basketball Hub</h1>
+
+<p>
+The best place to explore basketball teams,
+players, tournaments and the latest sports news.
+</p>
+
+<a href="#" class="btn">Explore Now</a>
+
+</div>
+
+</section>
+<section class="container">
+
+<h2 class="title">Featured Categories</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=80" alt="Player">
+<h3>Top Players</h3>
+<p>Meet the world's greatest basketball players and learn about their achievements.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=700&q=80" alt="Teams">
+<h3>Best Teams</h3>
+<p>Explore famous basketball clubs and national teams from around the world.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80" alt="News">
+<h3>Latest News</h3>
+<p>Stay updated with tournaments, match results and basketball events.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>30+</h2>
+<p>NBA Teams</p>
+</div>
+
+<div class="stat">
+<h2>500+</h2>
+<p>Professional Players</p>
+</div>
+
+<div class="stat">
+<h2>75+</h2>
+<p>Years of NBA History</p>
+</div>
+
+<div class="stat">
+<h2>1000+</h2>
+<p>Matches Every Season</p>
+</div>
+
+</section>
+
+<section class="container">
+
+<h2 class="title">Top Basketball Teams</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=700&q=80" alt="Lakers">
+<h3>Los Angeles Lakers</h3>
+<p>One of the most successful basketball clubs in NBA history.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80" alt="Celtics">
+<h3>Boston Celtics</h3>
+<p>A legendary franchise with many championship titles.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=80" alt="Warriors">
+<h3>Golden State Warriors</h3>
+<p>Known for exciting basketball and championship success.</p>
+</div>
+
+</div>
+
+</section>
+<section class="container">
+  
+  <h2 class="title">Latest Basketball News</h2>
+  
+  <div class="cards">
+    
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80" alt="NBA Finals">
+      <h3>NBA Finals 2026</h3>
+      <p>The NBA Finals are attracting millions of fans around the world with exciting performances.</p>
+    </div>
+    
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=80" alt="Young Players">
+      <h3>Rising Stars</h3>
+      <p>Young basketball players continue to impress fans with outstanding talent and skills.</p>
+    </div>
+    
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=700&q=80" alt="Championship">
+      <h3>World Championship</h3>
+      <p>National teams are preparing for the next international basketball championship.</p>
+    </div>
+    
+  </div>
+  
+</section>
+
+<section class="container">
+  
+  <h2 class="title">Upcoming Matches</h2>
+
+    <table style="width:100%;border-collapse:collapse;background:#fff;box-shadow:0 5px 15px rgba(0,0,0,.2);border-radius:10px;overflow:hidden;">
+    
+    <tr style="background:#0d1b2a;color:#fff;">
+      <th style="padding:15px;border: 1px solid #ddd;">Match</th>
+      <th>Date</th>
+      <th>Venue</th>
+    </tr>
+    
+    <tr>
+      <td style="padding:15px;border: 1px solid #ddd;">Lakers vs Warriors</td>
+      <td>20 July 2026</td>
+      <td>Los Angeles</td>
+    </tr>
+    
+    <tr>
+      <td style="padding:15px;border: 1px solid #ddd;">Celtics vs Bulls</td>
+      <td>22 July 2026</td>
+      <td>Boston</td>
+    </tr>
+    
+    <tr>
+      <td style="padding:15px;border: 1px solid #ddd;">Heat vs Suns</td>
+      <td>25 July 2026</td>
+      <td>Miami</td>
+    </tr>
+    
+  </table>
+  
+</section>
+
+
+<footer>
+
+<h3>Basketball Hub</h3>
+
+<p>Your number one destination for basketball fans around the world.</p>
+
+<br>
+
+<p>
+Created By:<br>
+Abdinaasir Mohamed Mohamud (C6250333)<br>
+Salaahudiin Mohamed Cusmaan (C6250322)
+</p>
+
+<br>
+
+<p>© 2026 Basketball Hub. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
+  

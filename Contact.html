@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+nav{
+    background:#0066cc;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.container{
+    width:80%;
+    max-width:700px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#0066cc;
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:bold;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0066cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#004d99;
+}
+
+.contact-info{
+    margin-top:30px;
+    text-align:center;
+}
+
+footer{
+    margin-top:30px;
+    background:#0066cc;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+@media(max-width:768px){
+    .container{
+        width:95%;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav ul li{
+        margin:10px 0;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="About.html">About</a></li>
+<li><a href="Teams.html">Teams</a></li>
+<li><a href="Contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<h1>Contact Us</h1>
+
+<form>
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Subject</label>
+<input type="text" placeholder="Subject">
+
+<label>Message</label>
+<textarea rows="6" placeholder="Write your message"></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+
+<div class="contact-info">
+<h2>Contact Information</h2>
+<p>📍 Mogadishu, Somalia</p>
+<p>📞 +252 61 XXXXXXX</p>
+<p>✉️ info@example.com</p>
+</div>
+
+</div>
+
+<footer>
+<p>&copy; 2026 Your Website | Group Members: Your Name & Partner Name</p>
+</footer>
+
+</body>
+</html>
